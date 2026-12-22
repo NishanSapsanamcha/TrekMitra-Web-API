@@ -6,7 +6,7 @@ import { UpdateUserDto } from './dto/update-user.dto.js';
 @Controller('users')
 export class UsersController {
   constructor(private readonly usersService: UsersService) {}
-  @Post('register')
+  @Post()
   register(@Body() dto: CreateUserDto) {
     return this.usersService.register(dto);
 

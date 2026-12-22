@@ -19,7 +19,7 @@ export class UsersService {
     const user = await this.userModel.create({
       ...
       dto, email, password: hashed });
-      const { password, ...result } = user.toObject();
+      const { password: _pw, ...result } = user.toObject();
       return result;
   
   // create(createUserDto: CreateUserDto) {

@@ -21,4 +21,12 @@ export class CreateUserDto {
     @MinLength(8)
     @MaxLength(64)
     password: string;
+
+    @IsNotEmpty()
+    @IsString()
+    username: string;
+
+    @IsNotEmpty()
+    @IsString()
+    phoneNumber: string;
 }
