@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* TrekMitra dark theme. Same values as the mobile app's AppColors. */
+@theme {
+  --color-background: #101312;
+  --color-surface: #1b201e;
+  --color-primary: #6be675;
+  --color-on-primary: #08200d;
+  --color-foreground: #ffffff;
+  --color-muted: #a7b0aa;
+  --color-outline: #333b37;
+  --color-sun: #ffb957;
+}
+
+@theme inline {
+  --font-sans: var(--font-manrope);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+@utility btn {
+  @apply inline-flex min-h-13 min-w-16 cursor-pointer items-center justify-center rounded-full px-6 text-base font-semibold transition disabled:opacity-60;
+}
+
+@layer components {
+  .field-label {
+    @apply mb-1 block text-sm font-medium;
+  }
+  .field-input {
+    @apply w-full rounded-2xl border border-outline bg-background px-4 py-3 outline-none focus:border-primary focus:ring-1 focus:ring-primary aria-invalid:border-red-400;
+  }
+  .field-error {
+    @apply mt-1 text-sm text-red-400;
+  }
+  .btn-primary {
+    @apply btn bg-primary text-on-primary hover:brightness-110;
+  }
+  .btn-outline {
+    @apply btn border border-outline text-foreground hover:bg-surface;
+  }
+  .text-link {
+    @apply font-medium text-primary hover:underline;
+  }
+}
