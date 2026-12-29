@@ -24,9 +24,5 @@ export class CreateUserDto {
 
     @IsNotEmpty()
     @IsString()
-    username: string;
-
-    @IsNotEmpty()
-    @IsString()
     phoneNumber: string;
 }

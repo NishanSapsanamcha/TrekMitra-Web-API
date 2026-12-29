@@ -10,9 +10,6 @@ export class User {
     @Prop({required: true, trim: true, unique: true, lowercase: true})
     email: string;
 
-    @Prop({required: true, trim: true, unique: true})
-    username: string;
-
     @Prop({required: true})
     password: string;
 
